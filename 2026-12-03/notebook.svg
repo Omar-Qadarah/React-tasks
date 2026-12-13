@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 500" fill="none" stroke="#172f28" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="#d9efdd" stroke="none" d="M55 218Q52 86 192 65T403 94Q522 134 501 277T343 456Q218 491 140 417T55 218"/>
+  <g transform="rotate(9 280 250)">
+    <rect x="138" y="79" width="287" height="359" rx="24" fill="#172f28"/>
+    <rect x="126" y="69" width="287" height="359" rx="24" fill="#ffbc41"/>
+    <rect x="123" y="62" width="282" height="352" rx="21" fill="#fffef8"/>
+    <path d="M148 149H380" stroke="#c8d9ce" stroke-width="3"/>
+    <g id="ring">
+      <circle cx="161" cy="92" r="7" fill="#172f28"/>
+      <path d="M161 92V53Q161 37 174 38Q187 39 187 53V61" stroke-width="7"/>
+    </g>
+    <use href="#ring" x="45"/><use href="#ring" x="90"/><use href="#ring" x="135"/><use href="#ring" x="180"/>
+    <g id="row">
+      <rect x="161" y="179" width="40" height="40" rx="8" fill="#a3dbb2"/>
+      <path d="M171 196L182 207L206 175" stroke-width="6"/>
+      <path d="M230 193H358M230 210H304" stroke-width="6"/>
+    </g>
+    <use href="#row" y="75"/>
+    <rect x="161" y="329" width="40" height="40" rx="8"/>
+    <path d="M230 343H353M230 360H317" stroke-width="6"/>
+  </g>
+  <g transform="translate(451 187) rotate(34)">
+    <path fill="#ff865f" d="M0 21Q0 0 19 0H38Q56 0 56 21V246L28 307L0 246Z"/>
+    <path fill="#fff0cc" d="M0 246L14 239L28 246L42 239L56 246L28 307Z"/>
+    <path d="M16 282H40L28 307Z" fill="#172f28"/>
+    <path d="M15 67V238M41 67V238" stroke-width="3"/>
+    <path d="M0 39H56V67H0Z" fill="#fffef8"/>
+  </g>
+  <g transform="translate(103 154) rotate(-13)">
+    <circle r="62" fill="#ffcd54"/>
+    <path d="M-17 -17V-6M17 -17V-6" stroke-width="8"/>
+    <path d="M-25 11Q0 43 25 11" stroke-width="5"/>
+  </g>
+  <path fill="#ffcd54" d="M459 47Q461 80 489 84Q463 89 459 121Q453 88 430 84Q456 78 459 47Z"/>
+  <path fill="#ff865f" d="M68 331Q71 354 90 359Q71 362 68 389Q63 362 44 359Q64 354 68 331Z"/>
+  <path d="M103 53L88 29M72 70L45 56M479 361L506 371M467 384L484 407"/>
+</svg>
